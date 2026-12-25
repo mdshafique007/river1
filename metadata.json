@@ -1,0 +1,6 @@
+{
+  "name": "TeeTime Sim",
+  "description": "Interactive golf simulator and tee-time booking app with live slot availability, hour packages, rescheduling, and simulated confirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

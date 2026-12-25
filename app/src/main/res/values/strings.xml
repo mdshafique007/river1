@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TeeTime Sim</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_bookings">My Bookings</string>
+    <string name="nav_club">Club</string>
+    <string name="sim_badge">Interactive Booking Simulator</string>
+    <string name="hero_eyebrow">CHAMPIONSHIP INDOOR GOLF</string>
+    <string name="hero_title">Reserve Your Bay &amp; Tee Time</string>
+    <string name="hero_subtitle">Live slot simulation with hourly bays, session packs, and instant receipts.</string>
+    <string name="cta_book_simulator">Book a Simulator</string>
+    <string name="section_quick_times">Next Open Tee Times</string>
+    <string name="section_bays">Simulator Bays</string>
+    <string name="section_packages">Session Bundles</string>
+    <string name="sim_no_charge_note">Simulation mode — no real payment is charged.</string>
+</resources>
